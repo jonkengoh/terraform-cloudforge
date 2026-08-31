@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+
+# Terraform
+.terraform/ # contains local state, provider plugins, and modules
+*.tfstate # information tf needs to know about infrastructure it is managing
+*.tfstate.* # backup copies of the state file
+*.tfvars # variable files
+*.tfvars.json # JSON formatted variable files
+crash.log # crash logs
+crash.*.log # backup crash logs
