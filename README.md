@@ -1,6 +1,6 @@
-Terraform Cloud Engineering Project
+# Terraform Cloud Engineering Project
 
-Overview
+## Overview
 
 This project is a hands-on cloud engineering learning project designed to build practical experience with cloud infrastructure, networking, security, Infrastructure as Code, and troubleshooting.
 
@@ -8,7 +8,7 @@ The infrastructure will be provisioned using Terraform and will be developed inc
 
 The project is also intended to serve as a technical portfolio project demonstrating practical understanding of cloud infrastructure and Infrastructure as Code.
 
-Objectives
+## Objectives
 
 The primary objectives of this project are to:
 
@@ -25,7 +25,7 @@ The primary objectives of this project are to:
 * Document architectural and engineering decisions.
 * Develop a reproducible infrastructure deployment that can be created and destroyed using Terraform.
 
-Planned Architecture
+## Planned Architecture
 
 The initial target architecture is:
 
@@ -56,7 +56,7 @@ The final architecture will be refined during development based on:
 
 The architecture diagram will be updated as the infrastructure develops.
 
-Technologies
+## Technologies
 
 Planned technologies include:
 
@@ -70,7 +70,7 @@ Planned technologies include:
 
 Additional AWS services will only be introduced where they provide meaningful learning or architectural value.
 
-Learning Focus
+## Learning Focus
 
 The project prioritises the following areas:
 
@@ -86,7 +86,7 @@ The project prioritises the following areas:
 
 The project intentionally avoids unnecessary architectural complexity. The goal is to understand the infrastructure rather than deploy a large number of services without understanding their purpose.
 
-Cost Considerations
+## Cost Considerations
 
 This is a learning project, so cost control is a major consideration.
 
@@ -94,13 +94,13 @@ Potentially chargeable resources will be identified before deployment. Resources
 
 No cloud credentials, secrets, private keys, or sensitive Terraform configuration will be committed to the repository.
 
-Project Status
+## Project Status
 
 Status: Planning / Terraform fundamentals
 
 The project is currently in the planning stage. Infrastructure has not yet been provisioned.
 
-Documentation
+## Documentation
 
 Project documentation will be developed alongside the infrastructure and will cover topics including:
 
@@ -113,7 +113,7 @@ Project documentation will be developed alongside the infrastructure and will co
 * Lessons learned
 * Future improvements
 
-Future Improvements
+## Future Improvements
 
 Potential future improvements include:
 
