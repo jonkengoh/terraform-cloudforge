@@ -2,10 +2,18 @@
 .DS_Store
 
 # Terraform
-.terraform/ # contains local state, provider plugins, and modules
-*.tfstate # information tf needs to know about infrastructure it is managing
-*.tfstate.* # backup copies of the state file
-*.tfvars # variable files
-*.tfvars.json # JSON formatted variable files
-crash.log # crash logs
-crash.*.log # backup crash logs
+# Local Terraform working directory containing provider plugins and modules
+.terraform/
+
+# Terraform state
+# Contains Terraform's recorded knowledge of managed infrastructure
+*.tfstate
+*.tfstate.*
+
+# Variable files
+*.tfvars
+*.tfvars.json
+
+# Crash logs
+crash.log
+crash.*.log
